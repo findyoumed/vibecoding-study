@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https.cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.svg" alt="Smiling Face Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="profile">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop"
+                    alt="My Profile Picture" style="border-radius: 50%;">
+                <div class="profile-text">
+                    <h2>안녕하세요!</h2>
+                    <p>저는 사진, 여행, 독서를 사랑하는 사람입니다. 세상의 아름다움을 발견하고 공유하는 것을 즐깁니다.</p>
+                </div>
+            </div>
+            <div class="interests" id="interests">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=300&h=200&fit=crop"
+                        alt="Photography">
+                    <h3>사진</h3>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=300&h=200&fit=crop"
+                        alt="Travel">
+                    <h3>여행</h3>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300&h=200&fit=crop"
+                        alt="Reading">
+                    <h3>독서</h3>
+                </div>
+            </div>
+        </section>
+        <div class="button-container">
+            <button id="show-btn">관심사 보이기</button>
+            <button id="hide-btn">관심사 숨기기</button>
+        </div>
+        <section id="contact" class="contact-section">
+            <h2>Contact Me</h2>
+            <div class="contact-links">
+                <a href="mailto:your-email@example.com" class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://github.com/your-github" target="_blank" class="contact-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

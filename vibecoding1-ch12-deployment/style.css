@@ -1,0 +1,37 @@
+body {
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.input-area {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-area p {
+    color: #666;
+    font-size: 14px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 400px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+#memo-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.memo-card {
+    background-color: yellow;
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    overflow: auto;
+    cursor: pointer;
+}
